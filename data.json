@@ -1518,11 +1518,22 @@
  {
   "id": "62xEzfBakfY",
   "title": "【 #白銀の城 】美しい街で起きる事件を追う【ローレン・イロアス/にじさんじ】",
-  "start": "2026-12-24T11:00:00Z",
+  "start": "2026-12-24T11:01:13Z",
+  "end": "2026-12-24T12:42:39Z",
+  "hours": 1.7,
+  "status": "done",
+  "thumb": "https://i.ytimg.com/vi/62xEzfBakfY/mqdefault.jpg",
+  "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+  "guest": false
+ },
+ {
+  "id": "ZoraXPIHtLQ",
+  "title": "【VCR STORY】メリーーーーークリスマス！！！【ローレン・イロアス/にじさんじ】",
+  "start": "2026-12-24T12:56:36Z",
   "end": null,
   "hours": 0,
-  "status": "upcoming",
-  "thumb": "https://i.ytimg.com/vi/62xEzfBakfY/mqdefault.jpg?v=6b239efa",
+  "status": "live",
+  "thumb": "https://i.ytimg.com/vi/ZoraXPIHtLQ/mqdefault.jpg?v=6b2d154a",
   "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
   "guest": false
  }
